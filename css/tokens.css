@@ -1,0 +1,13 @@
+/* HIVE CAI Lab design tokens. Change values here; site.css only refers to these names. */
+:root{
+  --honey:#EFD349; --comb:#FBF3CB; --signal:#12508A; --signal-deep:#0C3A66;
+  --ink:#000000; --ink-soft:#474741; --paper:#FFFFFF; --rule:#D9D6C6;
+  --font-display:"Outfit Variable","Outfit","Century Gothic",sans-serif;
+  --font-body:"Atkinson Hyperlegible Next Variable","Atkinson Hyperlegible Next","Atkinson Hyperlegible",system-ui,sans-serif;
+  --text-display:clamp(3rem,6.6vw,6.25rem); --text-h2:clamp(2.125rem,3.6vw,3.375rem); --text-h3:clamp(1.375rem,1.9vw,1.75rem);
+  --text-lead:clamp(1.1875rem,1.5vw,1.375rem); --text-body:1.0625rem; --text-small:.9375rem;
+  --space-1:4px; --space-2:8px; --space-3:12px; --space-4:16px; --space-6:24px; --space-8:32px; --space-12:48px; --space-16:64px;
+  --space-section:clamp(72px,8.4vw,128px);
+  --radius-control:8px; --radius-image:4px;
+  --stroke-bubble:4px; --hex:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);
+}

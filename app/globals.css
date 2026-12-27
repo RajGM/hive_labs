@@ -1,0 +1,9 @@
+/* The design system: tokens first, then components. Edit css/tokens.css to change the look everywhere. */
+@import '../css/tokens.css';
+@import '../css/site.css';
+
+:root {
+  --font-display: var(--font-outfit), 'Century Gothic', sans-serif;
+  --font-body: var(--font-atkinson), system-ui, sans-serif;
+  scroll-padding-top: 24px;
+}

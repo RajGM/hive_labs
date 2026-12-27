@@ -1,0 +1,719 @@
+[
+  {
+    "id": "person-malak-sadek",
+    "type": "people",
+    "file": "assets/people/malak-sadek.jpg",
+    "alt": "Portrait of Dr. Malak Sadek",
+    "width": 800,
+    "height": 800,
+    "bytes": 106313,
+    "source": "https://hive.chia.cam.ac.uk/img/malak.jpg"
+  },
+  {
+    "id": "person-imane-chafi",
+    "type": "people",
+    "file": "assets/people/imane-chafi.jpg",
+    "alt": "Portrait of Dr. Imane Chafi",
+    "width": 500,
+    "height": 500,
+    "bytes": 39894,
+    "source": "https://hive.chia.cam.ac.uk/img/imane-chafi.jpg"
+  },
+  {
+    "id": "person-hana-ahmed-mahmoud",
+    "type": "people",
+    "file": "assets/people/hana-ahmed-mahmoud.jpg",
+    "alt": "Portrait of Hana Ahmed-Mahmoud",
+    "width": 800,
+    "height": 800,
+    "bytes": 123917,
+    "source": "https://hive.chia.cam.ac.uk/img/hana-ahmed-mahmoud.jpg"
+  },
+  {
+    "id": "person-kai-antar",
+    "type": "people",
+    "file": "assets/people/kai-antar.jpg",
+    "alt": "Portrait of Kai Antar",
+    "width": 671,
+    "height": 671,
+    "bytes": 43137,
+    "source": "https://hive.chia.cam.ac.uk/img/kai-antar.jpg"
+  },
+  {
+    "id": "person-emmanuel-peruzzi",
+    "type": "people",
+    "file": "assets/people/emmanuel-peruzzi.jpg",
+    "alt": "Portrait of Emmanuel Peruzzi",
+    "width": 559,
+    "height": 559,
+    "bytes": 38844,
+    "source": "https://hive.chia.cam.ac.uk/img/emmanuel-peruzzi.jpg"
+  },
+  {
+    "id": "person-ishita-sarraf",
+    "type": "people",
+    "file": "assets/people/ishita-sarraf.jpg",
+    "alt": "Portrait of Ishita Sarraf",
+    "width": 360,
+    "height": 360,
+    "bytes": 24639,
+    "source": "https://hive.chia.cam.ac.uk/img/ishita-sarraf.jpg"
+  },
+  {
+    "id": "person-yan-zhang",
+    "type": "people",
+    "file": "assets/people/yan-zhang.jpg",
+    "alt": "Portrait of Yan Zhang",
+    "width": 800,
+    "height": 800,
+    "bytes": 49668,
+    "source": "https://hive.chia.cam.ac.uk/img/yan-zhang.jpg"
+  },
+  {
+    "id": "person-haonan-ke",
+    "type": "people",
+    "file": "assets/people/haonan-ke.jpg",
+    "alt": "Portrait of Haonan Ke",
+    "width": 800,
+    "height": 800,
+    "bytes": 114368,
+    "source": "https://hive.chia.cam.ac.uk/img/haonan-ke.jpg"
+  },
+  {
+    "id": "person-darakhshan-nazir",
+    "type": "people",
+    "file": "assets/people/darakhshan-nazir.jpg",
+    "alt": "Portrait of Darakhshan Nazir",
+    "width": 800,
+    "height": 800,
+    "bytes": 99254,
+    "source": "https://hive.chia.cam.ac.uk/img/darakhshan-nazir.jpg"
+  },
+  {
+    "id": "person-sara-singergy",
+    "type": "people",
+    "file": "assets/people/sara-singergy.jpg",
+    "alt": "Portrait of Sara Singergy",
+    "width": 786,
+    "height": 800,
+    "bytes": 76613,
+    "source": "https://hive.chia.cam.ac.uk/img/sara-singergy.jpeg"
+  },
+  {
+    "id": "person-yuying-tang",
+    "type": "people",
+    "file": "assets/people/yuying-tang.jpg",
+    "alt": "Portrait of Yuying Tang",
+    "width": 620,
+    "height": 620,
+    "bytes": 50963,
+    "source": "https://hive.chia.cam.ac.uk/img/yuying-tang.jpg"
+  },
+  {
+    "id": "person-eshan-varma",
+    "type": "people",
+    "file": "assets/people/eshan-varma.jpg",
+    "alt": "Portrait of Eshan Varma",
+    "width": 800,
+    "height": 800,
+    "bytes": 57369,
+    "source": "https://hive.chia.cam.ac.uk/img/eshan-varma.jpeg"
+  },
+  {
+    "id": "person-yihang-zhao",
+    "type": "people",
+    "file": "assets/people/yihang-zhao.jpg",
+    "alt": "Portrait of Yihang Zhao",
+    "width": 482,
+    "height": 482,
+    "bytes": 25087,
+    "source": "https://hive.chia.cam.ac.uk/img/yihang-zhao.jpg"
+  },
+  {
+    "id": "person-dmytro-zhuk",
+    "type": "people",
+    "file": "assets/people/dmytro-zhuk.jpg",
+    "alt": "Portrait of Dmytro Zhuk",
+    "width": 800,
+    "height": 800,
+    "bytes": 70160,
+    "source": "https://hive.chia.cam.ac.uk/img/dmytro.jpg"
+  },
+  {
+    "id": "person-celine-mougenot",
+    "type": "people",
+    "file": "assets/people/celine-mougenot.jpg",
+    "alt": "Portrait of Dr. Céline Mougenot",
+    "width": 462,
+    "height": 462,
+    "bytes": 34565,
+    "source": "https://hive.chia.cam.ac.uk/img/celine.jpg"
+  },
+  {
+    "id": "person-rafael-a-calvo",
+    "type": "people",
+    "file": "assets/people/rafael-a-calvo.jpg",
+    "alt": "Portrait of Prof. Rafael A. Calvo",
+    "width": 800,
+    "height": 800,
+    "bytes": 75328,
+    "source": "https://hive.chia.cam.ac.uk/img/rafa.jpg"
+  },
+  {
+    "id": "person-edyta-bogucka",
+    "type": "people",
+    "file": "assets/people/edyta-bogucka.jpg",
+    "alt": "Portrait of Dr.-Ing. Edyta Bogucka",
+    "width": 799,
+    "height": 800,
+    "bytes": 100008,
+    "source": "https://hive.chia.cam.ac.uk/img/Edyta.jpg"
+  },
+  {
+    "id": "person-willem-van-der-maden",
+    "type": "people",
+    "file": "assets/people/willem-van-der-maden.jpg",
+    "alt": "Portrait of Dr. Willem van der Maden",
+    "width": 800,
+    "height": 800,
+    "bytes": 79928,
+    "source": "https://hive.chia.cam.ac.uk/img/willem.jpg"
+  },
+  {
+    "id": "person-smit-desai",
+    "type": "people",
+    "file": "assets/people/smit-desai.jpg",
+    "alt": "Portrait of Dr. Smit Desai",
+    "width": 800,
+    "height": 800,
+    "bytes": 69648,
+    "source": "https://hive.chia.cam.ac.uk/img/smit.jpg"
+  },
+  {
+    "id": "person-minja-axelsson",
+    "type": "people",
+    "file": "assets/people/minja-axelsson.jpg",
+    "alt": "Portrait of Dr. Minja Axelsson",
+    "width": 800,
+    "height": 800,
+    "bytes": 82826,
+    "source": "https://hive.chia.cam.ac.uk/img/minja.jpg"
+  },
+  {
+    "id": "person-echo-wan",
+    "type": "people",
+    "file": "assets/people/echo-wan.jpg",
+    "alt": "Portrait of Echo Wan",
+    "width": 800,
+    "height": 800,
+    "bytes": 76165,
+    "source": "https://hive.chia.cam.ac.uk/img/echo.jpg"
+  },
+  {
+    "id": "person-adam-jaamour",
+    "type": "people",
+    "file": "assets/people/adam-jaamour.jpg",
+    "alt": "Portrait of Adam Jaamour",
+    "width": 799,
+    "height": 800,
+    "bytes": 87668,
+    "source": "https://hive.chia.cam.ac.uk/img/adam.jpg"
+  },
+  {
+    "id": "person-babs-khalidson",
+    "type": "people",
+    "file": "assets/people/babs-khalidson.jpg",
+    "alt": "Portrait of Babs Khalidson",
+    "width": 800,
+    "height": 800,
+    "bytes": 45792,
+    "source": "https://hive.chia.cam.ac.uk/img/babs.jpg"
+  },
+  {
+    "id": "person-callum-macpherson",
+    "type": "people",
+    "file": "assets/people/callum-macpherson.jpg",
+    "alt": "Portrait of Callum Macpherson",
+    "width": 800,
+    "height": 800,
+    "bytes": 34431,
+    "source": "https://hive.chia.cam.ac.uk/img/callum.jpg"
+  },
+  {
+    "id": "person-diana-canghizer",
+    "type": "people",
+    "file": "assets/people/diana-canghizer.jpg",
+    "alt": "Portrait of Diana Canghizer",
+    "width": 800,
+    "height": 800,
+    "bytes": 59715,
+    "source": "https://hive.chia.cam.ac.uk/img/diana.jpg"
+  },
+  {
+    "id": "person-shyam-krishna",
+    "type": "people",
+    "file": "assets/people/shyam-krishna.jpg",
+    "alt": "Portrait of Dr. Shyam Krishna",
+    "width": 560,
+    "height": 560,
+    "bytes": 39341,
+    "source": "https://hive.chia.cam.ac.uk/img/shyam.jpg"
+  },
+  {
+    "id": "person-hind-arekat",
+    "type": "people",
+    "file": "assets/people/hind-arekat.jpg",
+    "alt": "Portrait of Hind Arekat",
+    "width": 800,
+    "height": 800,
+    "bytes": 92121,
+    "source": "https://hive.chia.cam.ac.uk/img/hind.jpg"
+  },
+  {
+    "id": "person-uta-hinrichs",
+    "type": "people",
+    "file": "assets/people/uta-hinrichs.jpg",
+    "alt": "Portrait of Dr. Uta Hinrichs",
+    "width": 800,
+    "height": 800,
+    "bytes": 89634,
+    "source": "https://hive.chia.cam.ac.uk/img/Uta.jpg"
+  },
+  {
+    "id": "person-loraine-clarke",
+    "type": "people",
+    "file": "assets/people/loraine-clarke.jpg",
+    "alt": "Portrait of Dr. Loraine Clarke",
+    "width": 233,
+    "height": 300,
+    "bytes": 11383,
+    "source": "https://hive.chia.cam.ac.uk/img/loraine.jpg"
+  },
+  {
+    "id": "person-emma-kallina",
+    "type": "people",
+    "file": "assets/people/emma-kallina.jpg",
+    "alt": "Portrait of Dr. Emma Kallina",
+    "width": 800,
+    "height": 800,
+    "bytes": 60187,
+    "source": "https://hive.chia.cam.ac.uk/img/emma.jpg"
+  },
+  {
+    "id": "person-ziwen-zhu",
+    "type": "people",
+    "file": "assets/people/ziwen-zhu.jpg",
+    "alt": "Portrait of Ziwen Zhu",
+    "width": 800,
+    "height": 799,
+    "bytes": 56439,
+    "source": "https://hive.chia.cam.ac.uk/img/ziwen-zhu.jpg"
+  },
+  {
+    "id": "person-dorian-peters",
+    "type": "people",
+    "file": "assets/people/dorian-peters.jpg",
+    "alt": "Portrait of Dr. Dorian Peters",
+    "width": 316,
+    "height": 315,
+    "bytes": 21783,
+    "source": "https://hive.chia.cam.ac.uk/img/dorian.jpg"
+  },
+  {
+    "id": "person-qian-shu-helen-wang",
+    "type": "people",
+    "file": "assets/people/qian-shu-helen-wang.jpg",
+    "alt": "Portrait of Qian Shu (Helen) Wang",
+    "width": 668,
+    "height": 800,
+    "bytes": 61144,
+    "source": "https://hive.chia.cam.ac.uk/img/helen.jpg"
+  },
+  {
+    "id": "person-afifah-kashif",
+    "type": "people",
+    "file": "assets/people/afifah-kashif.jpg",
+    "alt": "Portrait of Afifah Kashif",
+    "width": 799,
+    "height": 800,
+    "bytes": 51951,
+    "source": "https://hive.chia.cam.ac.uk/img/afifah.JPG"
+  },
+  {
+    "id": "person-amirat-abdulsalam",
+    "type": "people",
+    "file": "assets/people/amirat-abdulsalam.jpg",
+    "alt": "Portrait of Amirat Abdulsalam",
+    "width": 667,
+    "height": 800,
+    "bytes": 61737,
+    "source": "https://hive.chia.cam.ac.uk/img/amirat.jpg"
+  },
+  {
+    "id": "person-anshul-sinha",
+    "type": "people",
+    "file": "assets/people/anshul-sinha.jpg",
+    "alt": "Portrait of Anshul Sinha",
+    "width": 640,
+    "height": 768,
+    "bytes": 28499,
+    "source": "https://hive.chia.cam.ac.uk/img/anshul.jpg"
+  },
+  {
+    "id": "person-qingfeng-huang",
+    "type": "people",
+    "file": "assets/people/qingfeng-huang.jpg",
+    "alt": "Portrait of Qingfeng Huang",
+    "width": 640,
+    "height": 768,
+    "bytes": 27314,
+    "source": "https://hive.chia.cam.ac.uk/img/qingfeng.jpg"
+  },
+  {
+    "id": "person-sydney-nguyen",
+    "type": "people",
+    "file": "assets/people/sydney-nguyen.jpg",
+    "alt": "Portrait of Sydney Nguyen",
+    "width": 800,
+    "height": 800,
+    "bytes": 81771,
+    "source": "https://hive.chia.cam.ac.uk/img/sydney.jpg"
+  },
+  {
+    "id": "person-isabelle-kohout",
+    "type": "people",
+    "file": "assets/people/isabelle-kohout.jpg",
+    "alt": "Portrait of Isabelle Kohout",
+    "width": 800,
+    "height": 800,
+    "bytes": 54899,
+    "source": "https://hive.chia.cam.ac.uk/img/isabelle.jpg"
+  },
+  {
+    "id": "photo-britchi-2026",
+    "type": "activities",
+    "file": "assets/activities/britchi-2026.jpg",
+    "alt": "Dr. Malak Sadek presenting “Do our Design Frameworks Age?” at the BritCHI community showcase",
+    "width": 1200,
+    "height": 900,
+    "bytes": 129888,
+    "source": "https://hive.chia.cam.ac.uk/img/carousel/1793700991030.jpg",
+    "match": "confirmed by signage or slide in the photo"
+  },
+  {
+    "id": "photo-ramsac-ai-summit-2026",
+    "type": "activities",
+    "file": "assets/activities/ramsac-ai-summit-2026.jpg",
+    "alt": "Audience at the Ramsac AI Summit, hosted at Dawn Capital",
+    "width": 1200,
+    "height": 900,
+    "bytes": 168957,
+    "source": "https://hive.chia.cam.ac.uk/img/carousel/1789555284143.jpg",
+    "match": "confirmed by signage or slide in the photo"
+  },
+  {
+    "id": "photo-lloyds-leading-with-ai-2026",
+    "type": "activities",
+    "file": "assets/activities/lloyds-leading-with-ai-2026.jpg",
+    "alt": "Talk on aligning conversational AI with human values in front of a seated audience",
+    "width": 1200,
+    "height": 900,
+    "bytes": 213939,
+    "source": "https://hive.chia.cam.ac.uk/img/carousel/1779447269449.jpg",
+    "match": "inferred from file date; confirm"
+  },
+  {
+    "id": "photo-hri-2026",
+    "type": "activities",
+    "file": "assets/activities/hri-2026.jpg",
+    "alt": "Afifah Kashif presenting “Governance as Methodology” in a lecture room",
+    "width": 1200,
+    "height": 900,
+    "bytes": 137536,
+    "source": "https://hive.chia.cam.ac.uk/img/carousel/1774611361124.jpg",
+    "match": "confirmed by signage or slide in the photo"
+  },
+  {
+    "id": "photo-cambridge-festival-2026",
+    "type": "activities",
+    "file": "assets/activities/cambridge-festival-2026.jpg",
+    "alt": "Two people working through a problem at a table with a laptop",
+    "width": 900,
+    "height": 1200,
+    "bytes": 204385,
+    "source": "https://hive.chia.cam.ac.uk/img/carousel/1774455387533.jpg",
+    "match": "inferred from file date; confirm"
+  },
+  {
+    "id": "photo-european-chatbot-summit-2026",
+    "type": "activities",
+    "file": "assets/activities/european-chatbot-summit-2026.jpg",
+    "alt": "Dr. Malak Sadek speaking on a panel at the European Chatbot Summit",
+    "width": 1200,
+    "height": 683,
+    "bytes": 92378,
+    "source": "https://hive.chia.cam.ac.uk/img/carousel/1774257790261.jpg",
+    "match": "confirmed by signage or slide in the photo"
+  },
+  {
+    "id": "photo-climate-hackathon-2026",
+    "type": "activities",
+    "file": "assets/activities/climate-hackathon-jury-2026.jpg",
+    "alt": "Poster: AI x city climate action hackathon 2026, meet the jury",
+    "width": 1080,
+    "height": 1080,
+    "bytes": 163044,
+    "source": "https://hive.chia.cam.ac.uk/img/carousel/1789630937172.jpg",
+    "match": "no matching entry in the activity list"
+  },
+  {
+    "id": "logo-mark",
+    "type": "brand",
+    "file": "assets/brand/hive-mark.png",
+    "alt": "HIVE CAI Lab mark",
+    "width": 560,
+    "height": 646,
+    "bytes": 68393,
+    "source": "https://hive.chia.cam.ac.uk/img/logo-transparent.png"
+  },
+  {
+    "id": "logo-wordmark",
+    "type": "brand",
+    "file": "assets/brand/hive-wordmark.png",
+    "alt": "HIVE CAI",
+    "width": 518,
+    "height": 158,
+    "bytes": 8971,
+    "source": "https://hive.chia.cam.ac.uk/img/text-transparent.png"
+  },
+  {
+    "id": "logo-chia",
+    "type": "brand",
+    "file": "assets/brand/chia-logo.png",
+    "alt": "Centre for Human-Inspired Artificial Intelligence",
+    "width": 1200,
+    "height": 875,
+    "bytes": 186079,
+    "source": "https://hive.chia.cam.ac.uk/img/chia-logo-transparent.png"
+  },
+  {
+    "id": "logo-cambridge",
+    "type": "brand",
+    "file": "assets/brand/cambridge-logo.png",
+    "alt": "University of Cambridge",
+    "width": 2362,
+    "height": 491,
+    "bytes": 149655,
+    "source": "https://hive.chia.cam.ac.uk/img/university-logo-transparent.png"
+  },
+  {
+    "id": "open-graph",
+    "type": "brand",
+    "file": "assets/brand/open-graph.png",
+    "alt": "HIVE CAI Lab share image",
+    "width": 1200,
+    "height": 630,
+    "bytes": 134815,
+    "source": "https://hive.chia.cam.ac.uk/img/open-graph.png"
+  },
+  {
+    "id": "favicon",
+    "type": "brand",
+    "file": "assets/brand/favicon.ico",
+    "alt": "",
+    "width": 16,
+    "height": 16,
+    "bytes": 15406,
+    "source": "https://hive.chia.cam.ac.uk/favicon.ico"
+  },
+  {
+    "id": "image-vessel",
+    "type": "images",
+    "file": "assets/images/landing-vessel.jpg",
+    "alt": "Honeycomb-like structure of stairways",
+    "width": 2560,
+    "height": 1708,
+    "bytes": 1026603,
+    "source": "https://hive.chia.cam.ac.uk/img/landing-image.jpg",
+    "credit": "Photo by Clay Banks on Unsplash",
+    "creditUrl": "https://unsplash.com/photos/brown-and-white-concrete-building-E4bn9ScilAA"
+  },
+  {
+    "id": "image-vsca",
+    "type": "images",
+    "file": "assets/images/vsca-toolkit.jpg",
+    "alt": "Illustration: before, designers, users and developers each hold separate robot parts; after, they assemble one robot together",
+    "width": 2000,
+    "height": 1414,
+    "bytes": 494759,
+    "source": "https://hive.chia.cam.ac.uk/img/toolkit-3.jpg"
+  },
+  {
+    "id": "image-vsca-codesign",
+    "type": "images",
+    "file": "assets/images/vsca-codesign.svg",
+    "alt": "Illustration in two halves. Before: a designer, a developer and a user stand apart, each holding their own value, beside an unfinished robot chatbot. After: together they fit the three values into one smiling robot chatbot",
+    "width": 1640,
+    "height": 1180,
+    "bytes": 43620,
+    "source": "drawn by tools/draw-vsca.mjs"
+  },
+  {
+    "id": "image-principles",
+    "type": "images",
+    "file": "assets/images/principles-diagram.jpg",
+    "alt": "Lab principles: Technology, Humans, Impact and HIVE CAI Lab",
+    "width": 2000,
+    "height": 1515,
+    "bytes": 145918,
+    "source": "https://hive.chia.cam.ac.uk/img/principles.jpg"
+  },
+  {
+    "id": "partner-imperial",
+    "type": "partners",
+    "file": "assets/partners/imperial.png",
+    "alt": "Imperial College London",
+    "width": 1200,
+    "height": 316,
+    "bytes": 76852,
+    "source": "https://hive.chia.cam.ac.uk/img/imperial.png"
+  },
+  {
+    "id": "partner-cfi",
+    "type": "partners",
+    "file": "assets/partners/cfi.png",
+    "alt": "Leverhulme Centre for the Future of Intelligence",
+    "width": 2021,
+    "height": 200,
+    "bytes": 19990,
+    "source": "https://hive.chia.cam.ac.uk/img/cfi.png"
+  },
+  {
+    "id": "partner-nokia-bell-labs",
+    "type": "partners",
+    "file": "assets/partners/nokia-bell-labs.png",
+    "alt": "Nokia Bell Labs",
+    "width": 1280,
+    "height": 610,
+    "bytes": 35536,
+    "source": "https://hive.chia.cam.ac.uk/img/nokia.png"
+  },
+  {
+    "id": "partner-st-andrews",
+    "type": "partners",
+    "file": "assets/partners/st-andrews.png",
+    "alt": "University of St Andrews",
+    "width": 1123,
+    "height": 383,
+    "bytes": 180860,
+    "source": "https://hive.chia.cam.ac.uk/img/st-andrews.png"
+  },
+  {
+    "id": "partner-edinburgh",
+    "type": "partners",
+    "file": "assets/partners/edinburgh.png",
+    "alt": "The University of Edinburgh",
+    "width": 831,
+    "height": 199,
+    "bytes": 39266,
+    "source": "https://hive.chia.cam.ac.uk/img/edinburgh.png"
+  },
+  {
+    "id": "partner-tu-delft",
+    "type": "partners",
+    "file": "assets/partners/tu-delft.png",
+    "alt": "Delft University of Technology (TU Delft)",
+    "width": 1200,
+    "height": 469,
+    "bytes": 31266,
+    "source": "https://hive.chia.cam.ac.uk/img/delft.png"
+  },
+  {
+    "id": "partner-itu-copenhagen",
+    "type": "partners",
+    "file": "assets/partners/itu-copenhagen.jpg",
+    "alt": "IT University of Copenhagen (ITU)",
+    "width": 1200,
+    "height": 131,
+    "bytes": 26163,
+    "source": "https://hive.chia.cam.ac.uk/img/copenhagen.jpg"
+  },
+  {
+    "id": "partner-chai-northeastern",
+    "type": "partners",
+    "file": "assets/partners/chai-northeastern.jpg",
+    "alt": "Conversational Human-AI Interactions Lab, Northeastern University",
+    "width": 1200,
+    "height": 609,
+    "bytes": 78883,
+    "source": "https://hive.chia.cam.ac.uk/img/chai.jpg"
+  },
+  {
+    "id": "partner-alan-turing-institute",
+    "type": "partners",
+    "file": "assets/partners/alan-turing-institute.png",
+    "alt": "The Alan Turing Institute",
+    "width": 960,
+    "height": 405,
+    "bytes": 16442,
+    "source": "https://hive.chia.cam.ac.uk/img/at.png"
+  },
+  {
+    "id": "partner-northumbria",
+    "type": "partners",
+    "file": "assets/partners/northumbria.png",
+    "alt": "Northumbria University Newcastle",
+    "width": 1320,
+    "height": 419,
+    "bytes": 273964,
+    "source": "https://hive.chia.cam.ac.uk/img/northumbria-logo.png"
+  },
+  {
+    "id": "partner-auc",
+    "type": "partners",
+    "file": "assets/partners/auc.png",
+    "alt": "The American University in Cairo",
+    "width": 632,
+    "height": 154,
+    "bytes": 15912,
+    "source": "https://hive.chia.cam.ac.uk/img/auc-logo.png"
+  },
+  {
+    "id": "partner-heriot-watt",
+    "type": "partners",
+    "file": "assets/partners/heriot-watt.webp",
+    "alt": "Heriot-Watt University",
+    "width": 960,
+    "height": 615,
+    "bytes": 41692,
+    "source": "https://hive.chia.cam.ac.uk/img/heriot-watt-logo.png"
+  },
+  {
+    "id": "funder-ihs",
+    "type": "funders",
+    "file": "assets/funders/ihs.png",
+    "alt": "Institute for Humane Studies",
+    "width": 446,
+    "height": 113,
+    "bytes": 6636,
+    "source": "https://hive.chia.cam.ac.uk/img/ihs.png"
+  },
+  {
+    "id": "funder-chrg",
+    "type": "funders",
+    "file": "assets/funders/chrg.png",
+    "alt": "Cambridge Humanities Research Grants Scheme",
+    "width": 400,
+    "height": 100,
+    "bytes": 18797,
+    "source": "https://hive.chia.cam.ac.uk/img/chrg.png"
+  },
+  {
+    "id": "doc-research-agenda",
+    "type": "documents",
+    "file": "assets/documents/research-agenda-2026-07.pdf",
+    "alt": "HIVE CAI Lab research agenda, July 2026",
+    "bytes": 12427731,
+    "source": "https://hive.chia.cam.ac.uk/Research%20Agenda%20%5BJuly%202026%5D.pdf"
+  }
+]

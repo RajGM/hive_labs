@@ -1,0 +1,879 @@
+{
+  "meta": {
+    "source": "https://hive.chia.cam.ac.uk/",
+    "captured": "2026-12-27",
+    "title": "HIVE CAI Lab",
+    "fullName": "Human Interactions, Values and Experiences with Conversational AI Lab",
+    "parent": "Centre for Human-Inspired AI (CHIA), University of Cambridge",
+    "address": "16 Mill Lane, Cambridge, CB2 1SB, United Kingdom",
+    "email": "hive@chia.cam.ac.uk",
+    "linkedin": "https://www.linkedin.com/company/hive-cai",
+    "scholar": "https://shorturl.at/8FPcg",
+    "description": "The HIVE CAI Lab advances human-centred, value-sensitive conversational AI through interdisciplinary HCI and design research, exploring industry practices, design democratisation, and participatory frameworks and tools."
+  },
+  "mission": {
+    "headline": "The HIVE CAI Lab explores Human Interactions, Values and Experiences with Conversational AI",
+    "tagline": "Many Voices, Shared Intelligence",
+    "question": "How do we make conversational AI systems that genuinely represent and support the diverse human values of the people who build and use them?",
+    "questionSource": "Research Agenda, July 2026",
+    "paragraphs": [
+      "The HIVE CAI Lab is full of busy bees working on advancing Human-Computer Interaction (HCI), AI, and design research to improve how conversational AI systems represent and support diverse human values.",
+      "We use interdisciplinary research methods to explore a wide range of questions, leading to new insights about conversational AI practitioners and users, participatory design frameworks and practical tools, and a better understanding of what is really at stake with these highly social and interactive technologies.",
+      "Our work supports the creation of conversational AI systems that are human-centred, value-sensitive, understandable, and customisable. We do this through two pathways."
+    ]
+  },
+  "pathways": [
+    {
+      "id": "living",
+      "title": "Living With Conversational AI Values",
+      "description": "How people perceive, interpret, experience, and are influenced by conversational AI value expressions."
+    },
+    {
+      "id": "shaping",
+      "title": "Shaping Conversational AI Values",
+      "description": "How human values get embedded, configured, and operationalised in conversational AI systems."
+    }
+  ],
+  "themes": [
+    {
+      "id": "literacy",
+      "title": "Conversational AI Literacy & User Agency",
+      "description": "Helping people understand, evaluate, and steer conversational AI behaviours.",
+      "pathway": "living"
+    },
+    {
+      "id": "impacts",
+      "title": "The Impacts of Conversational AI Values on Users",
+      "description": "Understanding how diverse users perceive, interact with, and are impacted by the values in conversational AI systems.",
+      "pathway": "living"
+    },
+    {
+      "id": "practitioners",
+      "title": "Practitioners’ Work with Values",
+      "description": "Understanding how AI practitioners conceptualise and operationalise values in their work.",
+      "pathway": "shaping"
+    },
+    {
+      "id": "value-visualisation",
+      "title": "Value Visualisation & Customisation",
+      "description": "Toolkits and interfaces for designing and building more value-sensitive conversational AI systems.",
+      "pathway": "shaping"
+    },
+    {
+      "id": "co-design",
+      "title": "Co-Design for Human-Centred Applications of Conversational AI",
+      "description": "Designing with others to build and evaluate human-centred conversational AI systems.",
+      "pathway": "shaping"
+    }
+  ],
+  "publications": [
+    {
+      "id": "knit-computational-boundary-objects-for-real",
+      "title": "KNIT: Computational Boundary Objects for Real-Time Convergence in Interdisciplinary Teams",
+      "authors": "Wan, E., Yin, C., Ito, A., Gao, Z., Jia, J., Taoka, Y., Saito, S., Sadek, M., & Mougenot, C.",
+      "venue": "CHI",
+      "year": 2026,
+      "award": "Honourable Mention",
+      "summary": "Developing an LLM-enhanced system that transforms AI-generated value proposition statements into boundary objects to help interdisciplinary teams converge during problem solving.",
+      "theme": "co-design",
+      "url": "https://dl.acm.org/doi/full/10.1145/3772318.3791921"
+    },
+    {
+      "id": "using-anti-values-as-conversational-ai",
+      "title": "Using Anti-Values as Conversational AI Design Constraints: Deciding on What We Shouldn't Build",
+      "authors": "Sadek, M. & Mougenot, C.",
+      "venue": "CUI",
+      "year": 2026,
+      "award": null,
+      "summary": "Utilising interdisciplinary lenses to explore anti-values as design constrains and how this reframes conversational AI design.",
+      "theme": "literacy",
+      "url": "https://dl.acm.org/doi/10.1145/3816046.3816300"
+    },
+    {
+      "id": "whose-values-demographic-influences-on-perceptions",
+      "title": "Whose Values? Demographic Influences on Perceptions of Conversational AI Value Alignment",
+      "authors": "Sadek, M. & Mougenot, C.",
+      "venue": "CUI",
+      "year": 2026,
+      "award": null,
+      "summary": "Measuring the impact of users' demographic attributes on their perception of chatbots' value alignment.",
+      "theme": "impacts",
+      "url": "https://dl.acm.org/doi/10.1145/3816046.3816265"
+    },
+    {
+      "id": "results-actionability-gap-understanding-how-practitioners",
+      "title": "Results-Actionability Gap: Understanding How Practitioners Evaluate LLM Products in the Wild",
+      "authors": "van der Maden, W., Sadek, M., Xiao, Z., Mottelson, A., Liao, Q.V. & Zhu, J.",
+      "venue": "CHI",
+      "year": 2026,
+      "award": null,
+      "summary": "An interview study with practitioners to understand how they evaluate LLM products in the wild and the challenges they face.",
+      "theme": "practitioners",
+      "url": "https://pure.itu.dk/da/publications/results-actionability-gap-understanding-how-practitioners-evaluat/"
+    },
+    {
+      "id": "knit-c-exploring-conversational-ai-facilitation",
+      "title": "KNIT-C: Exploring Conversational AI Facilitation of Group Convergence Through Computational Boundary Objects",
+      "authors": "Wan, E., Mougenot, C. & Sadek, M.",
+      "venue": "CUI",
+      "year": 2026,
+      "award": null,
+      "summary": "Extending the KNIT framework with a conversational interface and a general audience setting.",
+      "theme": "co-design",
+      "url": "https://dl.acm.org/doi/10.1145/3816046.3816292"
+    },
+    {
+      "id": "codesigning-ai-with-end-users-an",
+      "title": "Codesigning AI with End-Users: An AI Literacy Toolkit for Nontechnical Audiences",
+      "authors": "Smith, F., Sadek, M., Wan, E., Ito, A., & Mougenot, C.",
+      "venue": "Interacting with Computers",
+      "year": 2025,
+      "award": null,
+      "summary": "Understanding the impact of an AI literacy toolkit on end-users' participation in co-designing AI systems.",
+      "theme": "literacy",
+      "url": "https://academic.oup.com/iwc/article/37/5/444/7717778"
+    },
+    {
+      "id": "challenges-in-value-sensitive-ai-design",
+      "title": "Challenges in Value-Sensitive AI Design: Insights from AI Practitioner Interviews",
+      "authors": "Sadek, M. & Mougenot, C.",
+      "venue": "International Journal of Human–Computer Interaction",
+      "year": 2025,
+      "award": null,
+      "summary": "An interview study with AI practitioners to understand how they conceptualise and operationalise values in their work.",
+      "theme": "practitioners",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/10447318.2024.2439021"
+    },
+    {
+      "id": "who-defines-ais-future-the-role",
+      "title": "Who Defines AI’s Future? The Role of Harmful AI Narratives",
+      "authors": "Kallina, E. & Sadek, M.",
+      "venue": "AI & Equality",
+      "year": 2024,
+      "award": null,
+      "summary": "Exploring how prevalent AI narratives shape public perceptions of AI, as well as the AI industry itself.",
+      "theme": "impacts",
+      "url": "https://aiequalitytoolbox.com/wp-content/uploads/2023/12/Chapter-1_-Who-Defines-AIs-Future_-The-Role-of-Harmful-AI-Narratives-.docx.pdf"
+    },
+    {
+      "id": "challenges-of-responsible-ai-in-practice",
+      "title": "Challenges of responsible AI in practice: scoping review and recommended actions",
+      "authors": "Sadek, M., Kallina, E., Bohné, T., Mougenot, C., Calvo, R.A. & Cave, S.",
+      "venue": "AI & Society",
+      "year": 2024,
+      "award": null,
+      "summary": "A review of how responsible AI struggles to operationalise its principles in practice with recommendations for best practices.",
+      "theme": "practitioners",
+      "url": "https://link.springer.com/article/10.1007/s00146-024-01880-9"
+    },
+    {
+      "id": "closing-the-socio-technical-gap-in",
+      "title": "Closing the Socio–Technical Gap in AI: The Need for Measuring Practitioners’ Attitudes and Perceptions",
+      "authors": "Sadek, M., Calvo, R.A. & Mougenot, C.",
+      "venue": "IEEE Technology and Society",
+      "year": 2024,
+      "award": null,
+      "summary": "A call for more empirical research on the attitudes and perceptions of AI practitioners towards responsible AI.",
+      "theme": "practitioners",
+      "url": "https://ieeexplore.ieee.org/abstract/document/10532140"
+    },
+    {
+      "id": "guidelines-for-integrating-value-sensitive-design",
+      "title": "Guidelines for integrating value-sensitive design in responsible AI toolkits",
+      "authors": "Sadek, M., Constantinides, M., Quercia, D. & Mougenot, C.",
+      "venue": "CHI",
+      "year": 2024,
+      "award": null,
+      "summary": "Understanding how responsible AI toolkits can better support designing with human values in mind.",
+      "theme": "value-visualisation",
+      "url": "https://dl.acm.org/doi/full/10.1145/3613904.3642810"
+    },
+    {
+      "id": "empowering-end-users-in-co-designing",
+      "title": "Empowering End-users in Co-Designing AI: An AI Literacy Card-Based Toolkit for Non-Technical Audiences",
+      "authors": "Smith, F., Sadek, M. & Mougenot, C.",
+      "venue": "BCS HCI",
+      "year": 2023,
+      "award": "Best Paper Award",
+      "summary": "Creating a toolkit to be used by AI practitioners when collaborating with users to design AI systems that can improve users' AI literacy and help them participate meaningfully.",
+      "theme": "literacy",
+      "url": "https://www.scienceopen.com/hosted-document?doi=10.14236/ewic/BCSHCI2023.2"
+    },
+    {
+      "id": "trends-challenges-and-processes-in-conversational",
+      "title": "Trends, Challenges and Processes in Conversational Agent Design: Exploring Practitioners’ Views through Semi-Structured Interviews",
+      "authors": "Sadek, M., Calvo, R.A. & Mougenot, C.",
+      "venue": "CUI",
+      "year": 2023,
+      "award": null,
+      "summary": "An interview study with conversational AI practitioners to understand their thoughts and experiences with the latest developments in the field.",
+      "theme": "practitioners",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3571884.3597143"
+    },
+    {
+      "id": "co-designing-conversational-agents-a-comprehensive",
+      "title": "Co-designing conversational agents: A comprehensive review and recommendations for best practices",
+      "authors": "Sadek, M., Calvo, R.A. & Mougenot, C.",
+      "venue": "Design Studies",
+      "year": 2023,
+      "award": null,
+      "summary": "A systematic review and best practices for how to collaboratively design conversational AI systems with stakeholders.",
+      "theme": "co-design",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0142694X23000716"
+    },
+    {
+      "id": "designing-value-sensitive-ai-a-critical",
+      "title": "Designing value-sensitive AI: a critical review and recommendations for socio-technical design processes",
+      "authors": "Sadek, M., Calvo, R.A. & Mougenot, C.",
+      "venue": "AI and Ethics",
+      "year": 2023,
+      "award": null,
+      "summary": "Reviewing how existing academic and industry-based design processes for AI systems support value-sensitive practices.",
+      "theme": "co-design",
+      "url": "https://link.springer.com/article/10.1007/s43681-023-00373-7"
+    }
+  ],
+  "futureAgenda": [
+    {
+      "id": "future-literacy",
+      "theme": "literacy",
+      "summary": "Developing an LLM literacy toolkit for the general public.",
+      "investigators": "Abdulsalam, A., Petti, U. & Sadek, M."
+    },
+    {
+      "id": "future-impacts",
+      "theme": "impacts",
+      "summary": "Critically examining value-sensitive design frameworks and practices across several factors such as global applicability, accounting for demographic diversity, and empirical measurement.",
+      "investigators": "Sadek, M., Sinha, A.K., van der Maden, W., Wan, E., Mougenot, C., Axelsson, M."
+    },
+    {
+      "id": "future-practitioners",
+      "theme": "practitioners",
+      "summary": "Understanding which values have been traditionally embedded and measured in AI systems.",
+      "investigators": "Sinha, A.K., van der Maden, W., Axelsson, M. & Sadek, M."
+    },
+    {
+      "id": "future-value-visualisation",
+      "theme": "value-visualisation",
+      "summary": "Exploring alternative ways for communicating and interacting with conversational AI values, such as interactive visualisations and prompting techniques.",
+      "investigators": "Sadek, M., Peters, D., Huang, Q.F, Bogucka, E., Hu, S., Kohout, I., Desai, S."
+    },
+    {
+      "id": "future-co-design",
+      "theme": "co-design",
+      "summary": "Exploring human-centred AI applications to support collaborative tasks such as problem solving and learning.",
+      "investigators": "Wang, Q.S., Axelsson, M., Wan, E., Sadek, M., Mougenot, C."
+    }
+  ],
+  "spotlight": {
+    "title": "The Value-Sensitive Conversational Agent (VSCA) Framework and Toolkit",
+    "url": "https://www.vsca-framework.com/",
+    "paper": "https://www.tandfonline.com/doi/full/10.1080/10447318.2024.2426737",
+    "image": "image-vsca-codesign",
+    "findings": [
+      "Users rated prototypes built with VSCA 50% better aligned with the creators’ intended values than a control prototype.",
+      "Users rated them 60% better aligned with their own personal values than a control prototype."
+    ],
+    "findingsSource": "Research Agenda, July 2026, p. 3"
+  },
+  "people": [
+    {
+      "id": "malak-sadek",
+      "name": "Dr. Malak Sadek",
+      "role": "Lab Director & PI",
+      "group": "lead",
+      "photo": "person-malak-sadek",
+      "url": "https://www.chia.cam.ac.uk/team/malak-sadek"
+    },
+    {
+      "id": "imane-chafi",
+      "name": "Dr. Imane Chafi",
+      "role": "Postdoctoral Researcher & Lab Manager",
+      "group": "lead",
+      "photo": "person-imane-chafi",
+      "url": "https://www.imanechafi.com/"
+    },
+    {
+      "id": "hana-ahmed-mahmoud",
+      "name": "Hana Ahmed-Mahmoud",
+      "role": "MPhil Student",
+      "group": "student",
+      "photo": "person-hana-ahmed-mahmoud",
+      "url": "https://www.linkedin.com/in/hana-ahmed-mahmoud/"
+    },
+    {
+      "id": "kai-antar",
+      "name": "Kai Antar",
+      "role": "MPhil Student",
+      "group": "student",
+      "photo": "person-kai-antar",
+      "url": "https://www.linkedin.com/in/kai-antar/"
+    },
+    {
+      "id": "emmanuel-peruzzi",
+      "name": "Emmanuel Peruzzi",
+      "role": "MPhil Student",
+      "group": "student",
+      "photo": "person-emmanuel-peruzzi",
+      "url": "https://www.linkedin.com/in/emanuel-peruzzi/"
+    },
+    {
+      "id": "ishita-sarraf",
+      "name": "Ishita Sarraf",
+      "role": "MPhil Student",
+      "group": "student",
+      "photo": "person-ishita-sarraf",
+      "url": "https://www.linkedin.com/in/ishita-sarraf?originalSubdomain=uk"
+    },
+    {
+      "id": "yan-zhang",
+      "name": "Yan Zhang",
+      "role": "MPhil Student",
+      "group": "student",
+      "photo": "person-yan-zhang",
+      "url": "https://www.linkedin.com/in/%E5%B2%A9-%E5%BC%A0-047bb0257/"
+    },
+    {
+      "id": "haonan-ke",
+      "name": "Haonan Ke",
+      "role": "Technical University of Munich",
+      "group": "visiting",
+      "photo": "person-haonan-ke",
+      "url": "https://www.linkedin.com/in/haonan-ke/"
+    },
+    {
+      "id": "darakhshan-nazir",
+      "name": "Darakhshan Nazir",
+      "role": "Bentley University, Fulbright Scholar",
+      "group": "visiting",
+      "photo": "person-darakhshan-nazir",
+      "url": "https://app.favikon.com/public/profile/darakhshan-nazir-674621260d30324b025f6d7e/"
+    },
+    {
+      "id": "sara-singergy",
+      "name": "Sara Singergy",
+      "role": "American University in Cairo",
+      "group": "visiting",
+      "photo": "person-sara-singergy",
+      "url": "https://www.linkedin.com/in/sara-elsingergy/"
+    },
+    {
+      "id": "yuying-tang",
+      "name": "Yuying Tang",
+      "role": "HKUST, Imperial College London, UAL",
+      "group": "visiting",
+      "photo": "person-yuying-tang",
+      "url": "https://madeby-yuyingtang.github.io/"
+    },
+    {
+      "id": "eshan-varma",
+      "name": "Eshan Varma",
+      "role": "Cornell University, Accenture",
+      "group": "visiting",
+      "photo": "person-eshan-varma",
+      "url": "https://www.linkedin.com/in/eshanv/"
+    },
+    {
+      "id": "yihang-zhao",
+      "name": "Yihang Zhao",
+      "role": "King's College London",
+      "group": "visiting",
+      "photo": "person-yihang-zhao",
+      "url": "https://www.kcl.ac.uk/people/yihang-zhao"
+    },
+    {
+      "id": "dmytro-zhuk",
+      "name": "Dmytro Zhuk",
+      "role": "University of Vienna",
+      "group": "visiting",
+      "photo": "person-dmytro-zhuk",
+      "url": "https://www.linkedin.com/in/dmytro-zhuk/?locale=de"
+    },
+    {
+      "id": "celine-mougenot",
+      "name": "Dr. Céline Mougenot",
+      "role": "Associate Professor in Human-Centred Design and Innovation, Imperial College London",
+      "group": "collaborator",
+      "photo": "person-celine-mougenot",
+      "url": "https://profiles.imperial.ac.uk/c.mougenot"
+    },
+    {
+      "id": "rafael-a-calvo",
+      "name": "Prof. Rafael A. Calvo",
+      "role": "Professor in Design Engineering, Imperial College London",
+      "group": "collaborator",
+      "photo": "person-rafael-a-calvo",
+      "url": "https://www.linkedin.com/in/rafael-a-calvo/"
+    },
+    {
+      "id": "edyta-bogucka",
+      "name": "Dr.-Ing. Edyta Bogucka",
+      "role": "Senior Research Scientist, Nokia Bell Labs",
+      "group": "collaborator",
+      "photo": "person-edyta-bogucka",
+      "url": "https://www.linkedin.com/in/epbogucka/?originalSubdomain=uk"
+    },
+    {
+      "id": "willem-van-der-maden",
+      "name": "Dr. Willem van der Maden",
+      "role": "Postdoctoral Researcher in Human-Centered AI Evaluation & Design, ITU Copenhagen",
+      "group": "collaborator",
+      "photo": "person-willem-van-der-maden",
+      "url": "https://www.linkedin.com/in/wlavandermaden/"
+    },
+    {
+      "id": "smit-desai",
+      "name": "Dr. Smit Desai",
+      "role": "Assistant Professor at the College of Arts, Media and Design, Northeastern University",
+      "group": "collaborator",
+      "photo": "person-smit-desai",
+      "url": "https://www.linkedin.com/in/smit-desai-6b54bb83/"
+    },
+    {
+      "id": "minja-axelsson",
+      "name": "Dr. Minja Axelsson",
+      "role": "Assistant Professor, Heriot-Watt University",
+      "group": "collaborator",
+      "photo": "person-minja-axelsson",
+      "url": "https://www.linkedin.com/in/minjaaxelsson/"
+    },
+    {
+      "id": "echo-wan",
+      "name": "Echo Wan",
+      "role": "Doctoral Student, Imperial College London & Patient Engagement Coordinator for Data Science Projects, Royal Marsden",
+      "group": "collaborator",
+      "photo": "person-echo-wan",
+      "url": "https://www.linkedin.com/in/echowan/"
+    },
+    {
+      "id": "adam-jaamour",
+      "name": "Adam Jaamour",
+      "role": "Lead AI Engineer at CausaLens",
+      "group": "guest-speaker",
+      "photo": "person-adam-jaamour",
+      "url": "https://www.linkedin.com/in/adamjaamour/"
+    },
+    {
+      "id": "babs-khalidson",
+      "name": "Babs Khalidson",
+      "role": "ML Engineer at Amazon AWS",
+      "group": "guest-speaker",
+      "photo": "person-babs-khalidson",
+      "url": "https://www.linkedin.com/in/babskhalidson/"
+    },
+    {
+      "id": "callum-macpherson",
+      "name": "Callum Macpherson",
+      "role": "Senior AI Engineer at Strava",
+      "group": "guest-speaker",
+      "photo": "person-callum-macpherson",
+      "url": "https://www.linkedin.com/in/callumjmac/"
+    },
+    {
+      "id": "diana-canghizer",
+      "name": "Diana Canghizer",
+      "role": "Doctoral Researcher at Imperial College London",
+      "group": "guest-speaker",
+      "photo": "person-diana-canghizer",
+      "url": "https://www.linkedin.com/in/dianacanghizer/"
+    },
+    {
+      "id": "shyam-krishna",
+      "name": "Dr. Shyam Krishna",
+      "role": "Research Lead at RAND Europe and UNESCO",
+      "group": "guest-speaker",
+      "photo": "person-shyam-krishna",
+      "url": "https://www.linkedin.com/in/shyamkrishna/"
+    },
+    {
+      "id": "hind-arekat",
+      "name": "Hind Arekat",
+      "role": "Design Consultant at IBM",
+      "group": "guest-speaker",
+      "photo": "person-hind-arekat",
+      "url": "https://www.linkedin.com/in/hind-arekat-7615941b7/"
+    },
+    {
+      "id": "uta-hinrichs",
+      "name": "Dr. Uta Hinrichs",
+      "role": "Associate Professor in Data Visualisation, Institute of Language, Cognition and Computation, University of Edinburgh",
+      "group": "past",
+      "photo": "person-uta-hinrichs",
+      "url": "https://www.research.ed.ac.uk/en/persons/uta-hinrichs/"
+    },
+    {
+      "id": "loraine-clarke",
+      "name": "Dr. Loraine Clarke",
+      "role": "Design Researcher & Lecturer, University of St Andrews",
+      "group": "past",
+      "photo": "person-loraine-clarke",
+      "url": "https://www.st-andrews.ac.uk/computer-science/people/lec24/"
+    },
+    {
+      "id": "emma-kallina",
+      "name": "Dr. Emma Kallina",
+      "role": "Postdoctoral Researcher, Research Center for Trustworthy Data Science and Security",
+      "group": "past",
+      "photo": "person-emma-kallina",
+      "url": "https://www.linkedin.com/in/emma-kallina/?originalSubdomain=uk"
+    },
+    {
+      "id": "ziwen-zhu",
+      "name": "Ziwen Zhu",
+      "role": "Visiting Researcher (Northumbria University)",
+      "group": "past",
+      "photo": "person-ziwen-zhu",
+      "url": "https://www.ziwendesign.com/"
+    },
+    {
+      "id": "dorian-peters",
+      "name": "Dr. Dorian Peters",
+      "role": "Assistant Professor in Ethical Design, Leverhulme Centre for the Future of Intelligence",
+      "group": "past",
+      "photo": "person-dorian-peters",
+      "url": "https://www.lcfi.ac.uk/people/dorian-peters"
+    },
+    {
+      "id": "qian-shu-helen-wang",
+      "name": "Qian Shu (Helen) Wang",
+      "role": "Currently: PhD Candidate at the Hong Kong University of Science and Technology",
+      "group": "past",
+      "photo": "person-qian-shu-helen-wang",
+      "url": "https://www.linkedin.com/in/helen-wang-cambridge/"
+    },
+    {
+      "id": "afifah-kashif",
+      "name": "Afifah Kashif",
+      "role": "Currently: Visiting Researcher at Stanford University",
+      "group": "past",
+      "photo": "person-afifah-kashif",
+      "url": "https://www.linkedin.com/in/afifah-k/"
+    },
+    {
+      "id": "amirat-abdulsalam",
+      "name": "Amirat Abdulsalam",
+      "role": "Currently: Research Fellow at the Global Center on AI Governance, and Research Assistant at the Digital Education Futures Initiative.",
+      "group": "past",
+      "photo": "person-amirat-abdulsalam",
+      "url": "https://www.mastercardfoundation.fund.cam.ac.uk/staff/amirat-abdulsalam"
+    },
+    {
+      "id": "anshul-sinha",
+      "name": "Anshul Sinha",
+      "role": "Currently: Analyst, Macro & Quantitative Strategy at Goldman Sachs",
+      "group": "past",
+      "photo": "person-anshul-sinha",
+      "url": "https://www.linkedin.com/in/anshulkks/"
+    },
+    {
+      "id": "qingfeng-huang",
+      "name": "Qingfeng Huang",
+      "role": "MPhil Student",
+      "group": "past",
+      "photo": "person-qingfeng-huang",
+      "url": "https://www.linkedin.com/in/qingfeng-huang/"
+    },
+    {
+      "id": "sydney-nguyen",
+      "name": "Sydney Nguyen",
+      "role": "MPhil Student",
+      "group": "past",
+      "photo": "person-sydney-nguyen",
+      "url": "https://www.linkedin.com/in/sydney-nguyen-7329441b1/"
+    },
+    {
+      "id": "isabelle-kohout",
+      "name": "Isabelle Kohout",
+      "role": "MPhil Student",
+      "group": "past",
+      "photo": "person-isabelle-kohout",
+      "url": "https://www.linkedin.com/in/isabellekohout/"
+    }
+  ],
+  "partners": [
+    {
+      "id": "imperial",
+      "name": "Imperial College London",
+      "url": "https://www.imperial.ac.uk/",
+      "logo": "partner-imperial"
+    },
+    {
+      "id": "cfi",
+      "name": "Leverhulme Centre for the Future of Intelligence",
+      "url": "https://www.lcfi.ac.uk/",
+      "logo": "partner-cfi"
+    },
+    {
+      "id": "nokia-bell-labs",
+      "name": "Nokia Bell Labs",
+      "url": "https://www.nokia.com/bell-labs/",
+      "logo": "partner-nokia-bell-labs"
+    },
+    {
+      "id": "st-andrews",
+      "name": "University of St Andrews",
+      "url": "https://www.st-andrews.ac.uk/",
+      "logo": "partner-st-andrews"
+    },
+    {
+      "id": "edinburgh",
+      "name": "The University of Edinburgh",
+      "url": "https://www.ed.ac.uk/",
+      "logo": "partner-edinburgh"
+    },
+    {
+      "id": "tu-delft",
+      "name": "Delft University of Technology (TU Delft)",
+      "url": "https://www.tudelft.nl/en/",
+      "logo": "partner-tu-delft"
+    },
+    {
+      "id": "itu-copenhagen",
+      "name": "IT University of Copenhagen (ITU)",
+      "url": "https://en.itu.dk/",
+      "logo": "partner-itu-copenhagen"
+    },
+    {
+      "id": "chai-northeastern",
+      "name": "Conversational Human-AI Interactions Lab, Northeastern University",
+      "url": "https://chai-nu.notion.site/home-site",
+      "logo": "partner-chai-northeastern"
+    },
+    {
+      "id": "alan-turing-institute",
+      "name": "The Alan Turing Institute",
+      "url": "https://www.turing.ac.uk/",
+      "logo": "partner-alan-turing-institute"
+    },
+    {
+      "id": "northumbria",
+      "name": "Northumbria University Newcastle",
+      "url": "https://www.northumbria.ac.uk/",
+      "logo": "partner-northumbria"
+    },
+    {
+      "id": "auc",
+      "name": "The American University in Cairo",
+      "url": "https://www.aucegypt.edu/",
+      "logo": "partner-auc"
+    },
+    {
+      "id": "heriot-watt",
+      "name": "Heriot-Watt University",
+      "url": "https://www.hw.ac.uk/",
+      "logo": "partner-heriot-watt"
+    }
+  ],
+  "funders": [
+    {
+      "id": "alan-turing-institute",
+      "name": "The Alan Turing Institute",
+      "url": "https://www.turing.ac.uk/",
+      "logo": "partner-alan-turing-institute"
+    },
+    {
+      "id": "cfi",
+      "name": "Leverhulme Centre for the Future of Intelligence",
+      "url": "https://www.lcfi.ac.uk/",
+      "logo": "partner-cfi"
+    },
+    {
+      "id": "ihs",
+      "name": "Institute for Humane Studies",
+      "url": "https://theihs.org/",
+      "logo": "funder-ihs"
+    },
+    {
+      "id": "chrg",
+      "name": "Cambridge Humanities Research Grants Scheme",
+      "url": "https://www.ahssresearch.group.cam.ac.uk/res-fund-opps/CHRG",
+      "logo": "funder-chrg"
+    }
+  ],
+  "activities": [
+    {
+      "id": "activity-britchi-2026",
+      "date": "Oct 2026",
+      "type": "Research",
+      "markdown": "**HIVE CAI Lab** is delivering a community showcase with [Dr. Dorian Peters](https://www.dorian-peters.com/) from the [Leverhulme Centre for the Future of Intelligence](https://www.lcfi.ac.uk/) at the British HCI Conference [BritCHI](https://www.britchi.uk/) on how HCI frameworks age over time.",
+      "url": null,
+      "photo": "photo-britchi-2026"
+    },
+    {
+      "id": "activity-ramsac-ai-summit-2026",
+      "date": "Sept 2026",
+      "type": "Outreach",
+      "markdown": "**Dr. Malak Sadek** delivered a session on why companies should be focusing on human-inspired AI and how this can impact trust and adoption at [Ramsac](https://www.ramsac.com/)'s AI Summit, hosted at [Dawn Capital](https://www.dawncapital.com/).",
+      "url": "https://www.linkedin.com/feed/foryou/?highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7506031108455587840",
+      "photo": "photo-ramsac-ai-summit-2026"
+    },
+    {
+      "id": "activity-malak-sadek-contributed-a-chapter-titled-social",
+      "date": "Aug 2026",
+      "type": "Research",
+      "markdown": "**Dr. Malak Sadek** contributed a chapter titled 'Social Presence and AI-Mediated Communication' to the [Palgrave Encyclopedia of Cyberpsychology](https://link.springer.com/referencework/10.1007/978-3-031-52643-5).",
+      "url": "https://link.springer.com/rwe/10.1007/978-3-031-52643-5_282-1#citeas",
+      "photo": null
+    },
+    {
+      "id": "activity-lloyds-leading-with-ai-2026",
+      "date": "Jun 2026",
+      "type": "Outreach",
+      "markdown": "**Dr. Malak Sadek** delivered a talk titled 'Human Values in AI Design' as part of [Lloyd Bank's 'Leading with AI' training program](https://www.lloydsbankinggroup.com/media/press-releases/2025/lloyds-banking-group-2025/lloyds-pioneers-ai-training.html) for senior leadership.",
+      "url": "https://www.linkedin.com/posts/malaksadek_leadership-aistrategy-aidesign-ugcPost-7463542806314250241-ftp0?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAACdPwK4BgYoJpjX_VYdfCWS2hzGr4rozTzI",
+      "photo": "photo-lloyds-leading-with-ai-2026"
+    },
+    {
+      "id": "activity-the-hive-cai-lab-has-three-forthcoming",
+      "date": "Jun 2026",
+      "type": "Research",
+      "markdown": "The HIVE CAI Lab has three forthcoming publications at the [ACM Conference for Conversational User Interfaces (CUI 2026)](https://cui.acm.org/2026/).",
+      "url": null,
+      "photo": null
+    },
+    {
+      "id": "activity-malak-sadek-was-elected-as-communications-officer",
+      "date": "May 2026",
+      "type": "Service",
+      "markdown": "**Dr. Malak Sadek** was elected as **Communications Officer** for the **British Computer Society (BCS)** Interaction Specialist Group. This is the oldest and largest group of HCI academics and professionals in Europe.",
+      "url": "https://www.bcs.org/membership-and-registrations/member-communities/interaction-specialist-group/",
+      "photo": null
+    },
+    {
+      "id": "activity-hive-cai-labs-publication-with-the-collective",
+      "date": "Apr 2026",
+      "type": "Research",
+      "markdown": "**HIVE CAI Lab's** publication with the **Collective Innovation Lab** at Imperial College London, 'KNIT: Computational Boundary Objects for Real-Time Convergence in Interdisciplinary Teams', at CHI 2026 has earned an **Honourable Mention**.",
+      "url": "https://programs.sigchi.org/chi/2026/program/content/223274",
+      "photo": null
+    },
+    {
+      "id": "activity-hri-2026",
+      "date": "Mar 2026",
+      "type": "Research",
+      "markdown": "**Afifah Kashif** presented her work ['Governance as Methodology: Toward Anticipatory, Design-Embedded Governance for HRI'](https://sites.google.com/view/interaiworkshophri2026/accepted-papers?authuser=0) at the InterAI Workshop at the [IEEE/ACM International Conference on Human-Robot Interaction (HRI 2026)](https://humanrobotinteraction.org/2026/) in Edinburgh. This was possible thanks to travel grants from [Clare College](https://www.clare.cam.ac.uk/) and the [Centre for Human-Inspired AI (CHIA)](https://chia.cam.ac.uk/).",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7443265633196113920/",
+      "photo": "photo-hri-2026"
+    },
+    {
+      "id": "activity-malak-sadek-and-dr-dorian-peters-held",
+      "date": "Mar 2026",
+      "type": "Outreach",
+      "markdown": "**Dr. Malak Sadek** and **Dr. Dorian Peters** held a workshop titled ['Aligning Conversational AI with Human Values'](https://www.facebook.com/IPPAnet/videos/can-ai-truly-support-human-flourishing-it-starts-with-embedding-your-values-from/919555910537110/) at [the International Positive Psychology Association](https://ippanetwork.org/)'s ['AI and the Future of Wellbeing' Summit](https://ippasummit.vfairs.com/).",
+      "url": "https://www.linkedin.com/posts/dorian-peters_ai-and-the-future-of-wellbeing-navigating-share-7425463313771311104-ItVN?utm_source=share&utm_medium=member_desktop&rcm=ACoAACdPwK4BgYoJpjX_VYdfCWS2hzGr4rozTzI",
+      "photo": null
+    },
+    {
+      "id": "activity-cambridge-festival-2026",
+      "date": "Mar 2026",
+      "type": "Outreach",
+      "markdown": "**Dr. Malak Sadek** and **Echo Wan** held an event at [The Cambridge Festival](https://www.festival.cam.ac.uk/) titled ['AI Facilitated Problem Solving'](https://www.festival.cam.ac.uk/events/problem-solving-more-problem-discovery-using-gamified-conversational-ai-support-collaborative) using an LLM facilitator to help members of the general public converge and solve problems together.",
+      "url": "https://www.linkedin.com/posts/malaksadek_yesterday-was-very-a-fulfilling-day-activity-7442605391819132928-NSO5?utm_source=share&utm_medium=member_desktop&rcm=ACoAACdPwK4BgYoJpjX_VYdfCWS2hzGr4rozTzI",
+      "photo": "photo-cambridge-festival-2026"
+    },
+    {
+      "id": "activity-european-chatbot-summit-2026",
+      "date": "Feb 2026",
+      "type": "Outreach",
+      "markdown": "**Dr. Malak Sadek** was part of a panel titled ['Making AI Sound Human. Should We? And What Happens When We Do?'](https://www.linkedin.com/posts/european-chatbot-summit_edinburgh-activity-7429502405077004288-CJ1L?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAACdPwK4BgYoJpjX_VYdfCWS2hzGr4rozTzI) at [The European Chatbot and Conversational AI Summit](https://theeuropeanchatbot.org/) in Edinburgh.",
+      "url": "https://www.linkedin.com/posts/malaksadek_europeanchatbotsummit-ai-chatbots-activity-7441776598904819713-IcmB?utm_source=share&utm_medium=member_desktop&rcm=ACoAACdPwK4BgYoJpjX_VYdfCWS2hzGr4rozTzI",
+      "photo": "photo-european-chatbot-summit-2026"
+    }
+  ],
+  "principles": [
+    {
+      "id": "technology",
+      "title": "Technology",
+      "items": [
+        "Cutting-edge topics",
+        "Novel technologies & applications",
+        "Design & development"
+      ]
+    },
+    {
+      "id": "humans",
+      "title": "Humans",
+      "items": [
+        "Empathy & dignity",
+        "Ethics & responsibility",
+        "Human-centred research methods"
+      ]
+    },
+    {
+      "id": "impact",
+      "title": "Impact",
+      "items": [
+        "Top-tier publication venues",
+        "Concrete evidence of relevance",
+        "Tangible outcomes"
+      ]
+    },
+    {
+      "id": "lab",
+      "title": "HIVE CAI Lab",
+      "items": [
+        "Positive research culture",
+        "Interdisciplinarity",
+        "Curiosity & open-mindedness",
+        "Honest and comfortable communication"
+      ]
+    }
+  ],
+  "join": {
+    "intro": [
+      "Interested in working at the intersection of HCI and conversational AI to shape user experiences and align with diverse values? Reach out to us!",
+      "We welcome new lab members that want to work on research and projects at the intersection of conversational AI and human values. Experience with empirical human/user research is preferred, as well as familiarity with computer science and AI.",
+      "We focus primarily on human-computer interaction and design research, with less emphasis on solely technical, computational or quantitative approaches."
+    ],
+    "funding": "Please note, we are currently only accepting students and visiting researchers who are funded through the University of Cambridge through existing fellowships and scholarships, or are self-funding. We cannot necessarily answer every email and we check them in batches.",
+    "collaborate": {
+      "text": "Get in touch to explore collaborative projects, joint grants, or shared initiatives with the HIVE CAI Lab.",
+      "url": "mailto:hive@chia.cam.ac.uk"
+    },
+    "form": "https://forms.cloud.microsoft/e/SKk280Hqnu",
+    "courses": [
+      {
+        "id": "mphil",
+        "title": "MPhil in Human-Inspired AI",
+        "url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/iethmphia",
+        "summary": "9-month Masters degree combining taught elements and independent research.",
+        "details": [
+          "Applications are automatically considered for various scholarships, but the Gates Cambridge Scholarships must be applied for separately in advance.",
+          "Taught modules have included topics such as: Responsible AI, Conversational AI, Designing AI Experiences, AI and Neuroscience, AI for Social Good, AI Ethics, Fundamentals of Data Science, Social Robotics and AI for Sustainability."
+        ]
+      },
+      {
+        "id": "phd",
+        "title": "PhD in Human-Inspired AI",
+        "url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/iethpdhii",
+        "summary": "4-year doctoral degree primarily consisting of research into relevant topics.",
+        "details": [
+          "Applications are automatically considered for various scholarships, but the Gates Cambridge Scholarships must be applied for separately in advance.",
+          "Interdisciplinary co-supervision is available. Please make sure you list Dr. Malak Sadek as a potential supervisor in your application."
+        ]
+      }
+    ]
+  },
+  "footerLinks": [
+    {
+      "label": "Accessibility",
+      "url": "https://www.cam.ac.uk/about-this-site/accessibility"
+    },
+    {
+      "label": "Freedom of Information",
+      "url": "https://www.information-compliance.admin.cam.ac.uk/foi"
+    },
+    {
+      "label": "Privacy Policy",
+      "url": "https://www.cam.ac.uk/about-this-site/privacy-policy"
+    },
+    {
+      "label": "Statement on Modern Slavery",
+      "url": "https://www.governanceandcompliance.admin.cam.ac.uk/policies-and-guidance/anti-slavery-and-anti-trafficking"
+    },
+    {
+      "label": "Terms and Conditions",
+      "url": "https://www.cam.ac.uk/about-this-site/terms-and-conditions"
+    }
+  ]
+}
